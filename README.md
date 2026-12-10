@@ -1,12 +1,11 @@
 ## OmniBM
-----
 
 ## Description
-----
+
 OmniBM is a frontend multiple systems, a visual interface designed to organize, catalog, and launch retro or emulated video games from a single location, eliminating the need to run each emulator individually or search for files manually.
 
 ## Imagen
-----
+
 Nintendo - Nintendo 64
 ![Main Screen](https://i.ibb.co/mmHJS2R/omnibm-n64.png)<br>
 
